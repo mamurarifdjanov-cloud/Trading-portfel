@@ -1,0 +1,2 @@
+# Trading-portfel
+Trading portfel
